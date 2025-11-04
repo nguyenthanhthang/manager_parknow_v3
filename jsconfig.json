@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "node",
+    "jsx": "react-jsx",
+    "baseUrl": "src",
+    "paths": {
+      "assets/*": ["assets/*"],
+      "views/*": ["views/*"],
+      "ui-component/*": ["ui-component/*"],
+      "utils/*": ["utils/*"],
+      "store/*": ["store/*"],
+      "routes/*": ["routes/*"],
+      "layout/*": ["layout/*"],
+      "themes/*": ["themes/*"],
+      "menu-items/*": ["menu-items/*"],
+      "hooks/*": ["hooks/*"]
+    },
+    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true
+  },
+  "include": ["src/**/*"],
+  "exclude": [
+    "node_modules",
+    "build",
+    "dist",
+    ".cache",
+    ".vscode",
+    "coverage",
+    "**/*.test.js",
+    "**/*.spec.js"
+  ]
+}

@@ -1,0 +1,452 @@
+// color variants
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "themes-vars.module.scss";
+
+// third-party
+@import "~react-perfect-scrollbar/dist/css/styles.css";
+
+// ==============================|| LIGHT BOX ||============================== //
+.fullscreen .react-images__blanket {
+  z-index: 1200;
+}
+
+// ==============================|| APEXCHART ||============================== //
+
+.apexcharts-legend-series .apexcharts-legend-marker {
+  margin-right: 8px;
+}
+
+// ==============================|| PERFECT SCROLLBAR ||============================== //
+
+.scrollbar-container {
+  .ps__rail-y {
+    &:hover > .ps__thumb-y,
+    &:focus > .ps__thumb-y,
+    &.ps--clicking .ps__thumb-y {
+      background-color: $grey500;
+      width: 5px;
+    }
+  }
+  .ps__thumb-y {
+    background-color: $grey500;
+    border-radius: 6px;
+    width: 5px;
+    right: 0;
+  }
+}
+
+.scrollbar-container.ps,
+.scrollbar-container > .ps {
+  &.ps--active-y > .ps__rail-y {
+    width: 5px;
+    background-color: transparent !important;
+    z-index: 999;
+    &:hover,
+    &.ps--clicking {
+      width: 5px;
+      background-color: transparent;
+    }
+  }
+  &.ps--scrolling-y > .ps__rail-y,
+  &.ps--scrolling-x > .ps__rail-x {
+    opacity: 0.4;
+    background-color: transparent;
+  }
+}
+
+.css-3r5omo-MuiGrid-root {
+  margin-top: 2px;
+}
+
+.css-3r5omo-MuiGrid-root {
+  margin-top: 30px;
+}
+
+.css-1l8n1ui-MuiPaper-root-MuiAppBar-root {
+  height: 10% !important;
+}
+
+// .MuiPopper-root {
+//   transform: translate(-130px, 60px) !important;
+// }
+
+// ==============================|| ANIMATION KEYFRAMES ||============================== //
+
+@keyframes wings {
+  50% {
+    transform: translateY(-40px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  53%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+    transform: translateZ(0);
+  }
+  40%,
+  43% {
+    animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06);
+    transform: translate3d(0, -5px, 0);
+  }
+  70% {
+    animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06);
+    transform: translate3d(0, -7px, 0);
+  }
+  80% {
+    transition-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+    transform: translateZ(0);
+  }
+  90% {
+    transform: translate3d(0, -2px, 0);
+  }
+}
+
+@keyframes slideY {
+  0%,
+  50%,
+  100% {
+    transform: translateY(0px);
+  }
+  25% {
+    transform: translateY(-10px);
+  }
+  75% {
+    transform: translateY(10px);
+  }
+}
+
+@keyframes slideX {
+  0%,
+  50%,
+  100% {
+    transform: translateX(0px);
+  }
+  25% {
+    transform: translateX(-10px);
+  }
+  75% {
+    transform: translateX(10px);
+  }
+}
+
+.css-9drkqd-MuiGrid-root {
+  padding-top: 0px !important;
+}
+
+.css-1hqxfpk-MuiDataGrid-root {
+  border: none;
+  //   border-radius: 12px !important;
+}
+
+.css-1dqeomg-MuiGrid-root {
+  margin-top: 20px;
+}
+
+.css-1iyq7zh-MuiDataGrid-columnHeaders {
+  background-color: #eef2f6;
+  min-height: 60px !important;
+  max-height: 60px !important;
+  line-height: 60px !important;
+  border-radius: 4px !important;
+}
+
+.css-1bxrt21 {
+  padding-top: 0 !important;
+  margin-top: 12px;
+  // border-top: none;
+  border: none !important;
+}
+
+.css-18yaaxc {
+  cursor: pointer;
+}
+
+.css-18yaaxc:hover {
+  background-color: #f1f1f1 !important;
+}
+
+// .css-8ybyx8-MuiPaper-root-MuiMenu-paper-MuiPopover-paper {
+//   width: 20%;
+//   left: 900px !important;
+// }
+
+.css-y599qu {
+  min-height: 65px !important;
+  max-height: 65px !important;
+  line-height: 56px;
+  align-items: center;
+  background-color: #eef2f6;
+  border-radius: 5px !important;
+  border: none;
+}
+
+// .css-g1ne49 {
+//   width: 20% !important;
+//   left: 900px !important;
+// }
+
+.MuiDataGrid-columnHeaderTitleContainer {
+  justify-content: flex-start;
+}
+
+.css-17pmaar-MuiCardContent-root {
+  padding-bottom: 0 !important;
+}
+// .MuiDataGrid-row {
+//   max-height: 58px !important;
+//   min-height: 58px !important;
+// }
+
+.css-axafay-MuiDataGrid-virtualScroller::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.css-axafay-MuiDataGrid-virtualScroller::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+
+.css-axafay-MuiDataGrid-virtualScroller::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 6px;
+}
+
+.css-axafay-MuiDataGrid-virtualScroller::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
+}
+
+.css-wop1k0-MuiDataGrid-footerContainer {
+  height: 20px;
+}
+
+// .MuiDataGrid-cell {
+//   justify-content: center !important;
+// }
+
+.css-g8plc8-MuiListItem-root:hover {
+  background-color: #f1f1f1;
+  cursor: pointer;
+}
+
+.css-1a6bxpb-MuiButtonBase-root-MuiButton-root {
+  background-color: none !important;
+}
+
+.ant-modal-content button,
+.ant-modal-content [type="button"] {
+  background-color: none !important;
+}
+
+.css-um19vb {
+  background-color: rgba(0, 0, 0, 0.4) !important;
+}
+
+.css-sox5kk-MuiBackdrop-root {
+  background-color: rgba(0, 0, 0, 0.4) !important;
+}
+
+.scrollable-container {
+  overflow: auto;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.stage-container {
+  position: relative;
+}
+
+.scrollable-stage {
+  overflow: auto;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  // display: flex;
+  // flex-direction: row;
+  // justify-content: center;
+  // align-items: center;
+}
+
+/* Target the scrollbar */
+.scrollable-stage::-webkit-scrollbar {
+  width: 10px; /* Set the width of the scrollbar */
+  height: 12px;
+}
+
+/* Style the thumb */
+.scrollable-stage::-webkit-scrollbar-thumb {
+  background-color: gray; /* Set the background color of the thumb */
+  border-radius: 5px; /* Set the radius of the thumb */
+}
+
+/* Style the track */
+.scrollable-stage::-webkit-scrollbar-track {
+  background-color: lightgray; /* Set the background color of the track */
+}
+
+canvas {
+  background: rgba(120, 89, 89, 0.431) !important;
+  border-radius: 10px !important;
+}
+
+// .ant-modal-content {
+//   margin-top: 15%;
+// }
+.ant-btn-primary {
+  background-color: #3d8bd9 !important;
+  border-radius: 20px;
+}
+
+.ant-btn-default {
+  background-color: #21bb16 !important;
+  border-radius: 20px;
+  color: #fff;
+}
+
+.reactEasyCrop_CropArea {
+  width: 300px !important;
+  height: 350px !important;
+}
+
+.swal-custom {
+  z-index: 9999;
+}
+
+.swal2-container {
+  z-index: 10000 !important;
+}
+
+// .css-1mlsene-MuiTypography-root {
+//   color: inherit;
+// }
+
+.css-126euq6-MuiButtonBase-root-MuiListItemButton-root:hover
+  .MuiListItemIcon-root {
+  color: #5e35b1;
+}
+
+.css-126euq6-MuiButtonBase-root-MuiListItemButton-root.Mui-selected {
+  background-color: #fff;
+}
+
+.css-126euq6-MuiButtonBase-root-MuiListItemButton-root:hover
+  .css-1mlsene-MuiTypography-root {
+  color: inherit;
+}
+
+.css-126euq6-MuiButtonBase-root-MuiListItemButton-root:hover {
+  svg {
+    color: inherit !important;
+  }
+}
+
+.css-14aglok-MuiButtonBase-root-MuiListItemButton-root.Mui-selected {
+  background-color: #fff;
+}
+
+.css-14aglok-MuiButtonBase-root-MuiListItemButton-root.Mui-selected svg {
+  color: #000 !important;
+}
+
+//CSS for toggle switch
+.switch {
+  --button-width: 3.7em;
+  --button-height: 1.8em;
+  --toggle-diameter: 1.5em;
+  --button-toggle-offset: calc(
+    (var(--button-height) - var(--toggle-diameter)) / 2
+  );
+  --toggle-shadow-offset: 10px;
+  --toggle-wider: 3em;
+  --color-grey: #cccccc;
+  --color-green: #4296f4;
+}
+
+.slider {
+  display: inline-block;
+  width: var(--button-width);
+  height: var(--button-height);
+  background-color: var(--color-grey);
+  border-radius: calc(var(--button-height) / 2);
+  position: relative;
+  transition: 0.3s all ease-in-out;
+}
+
+.slider:hover {
+  cursor: pointer;
+}
+
+.slider::after {
+  content: "";
+  display: inline-block;
+  width: var(--toggle-diameter);
+  height: var(--toggle-diameter);
+  background-color: #fff;
+  border-radius: calc(var(--toggle-diameter) / 2);
+  position: absolute;
+  top: var(--button-toggle-offset);
+  transform: translateX(var(--button-toggle-offset));
+  box-shadow: var(--toggle-shadow-offset) 0
+    calc(var(--toggle-shadow-offset) * 4) rgba(0, 0, 0, 0.1);
+  transition: 0.3s all ease-in-out;
+}
+
+.switch input[type="checkbox"]:checked + .slider {
+  background-color: var(--color-green);
+}
+
+.switch input[type="checkbox"]:checked + .slider::after {
+  transform: translateX(
+    calc(
+      var(--button-width) - var(--toggle-diameter) - var(--button-toggle-offset)
+    )
+  );
+  box-shadow: calc(var(--toggle-shadow-offset) * -1) 0
+    calc(var(--toggle-shadow-offset) * 4) rgba(0, 0, 0, 0.1);
+}
+
+.switch input[type="checkbox"] {
+  display: none;
+}
+
+.switch input[type="checkbox"]:active + .slider::after {
+  width: var(--toggle-wider);
+}
+
+.switch input[type="checkbox"]:checked:active + .slider::after {
+  transform: translateX(
+    calc(
+      var(--button-width) - var(--toggle-wider) - var(--button-toggle-offset)
+    )
+  );
+}
+
+.css-m381cg.Mui-selected svg {
+  color: #000;
+}
+
+.css-1wgel6j:hover .css-qm4pzf svg {
+  color: #064789;
+}
+
+.css-1wgel6j:hover p,
+.css-1wgel6j:hover svg {
+  color: #064789 !important;
+}
